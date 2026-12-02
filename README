@@ -1,0 +1,87 @@
+# ☁️ Cloud-Based File Storage System
+
+A simple and secure cloud-based file storage application built using Python and Streamlit, with Google Authentication and Supabase Cloud Storage.
+
+## 🚀 Features
+
+- **Google Login:** Secure user authentication using Google.
+- **File Upload:** Upload files directly to cloud storage.
+- **File Download:** Access and download stored files.
+- **File Management:** View and delete uploaded files.
+- **Private Storage:** Files are stored in a private cloud storage bucket.
+- **User-Specific Access:** Users can access only their own files.
+- **Versioning:** Supports file version management.
+
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- Google OAuth 2.0
+- Supabase Storage
+- Supabase Database
+- Git and GitHub
+
+## 📂 Project Structure
+
+```text
+cloud-storage/
+│
+├── app.py
+├── requirements.txt
+├── .gitignore
+└── .streamlit/
+    └── secrets.toml
+```
+
+## ⚙️ Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/cloud-file-storage.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd cloud-file-storage
+```
+
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Configure your credentials in `.streamlit/secrets.toml`:
+
+```toml
+SUPABASE_URL = "your-project-url"
+SUPABASE_KEY = "your-publishable-key"
+```
+
+5. Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## 🔐 Security
+
+- Google OAuth authentication.
+- Private cloud storage bucket.
+- Row Level Security (RLS) policies.
+- User-specific file access.
+- Credentials excluded from GitHub.
+
+## 🎯 Project Objective
+
+The objective of this project is to develop a simple cloud-based file storage platform where users can securely authenticate, upload, manage, and download their files through a web interface.
+
+## 👨‍💻 Project Status
+
+**Completed** – Core authentication, file upload, download, and management functionality implemented.
+
+---
+
+Made with Python and Streamlit.
